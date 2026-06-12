@@ -1,0 +1,2 @@
+# No external dependencies currently needed until API key is added.
+# google-genai==0.3.0 
